@@ -1,0 +1,40 @@
+# Exercise 1 — Question 4: Largest of Three
+
+## Algorithm
+1. Start
+2. Read three numbers (A, B, C)
+3. Set Max = A
+4. If B > Max, set Max = B
+5. If C > Max, set Max = C
+6. Print Max
+7. End
+
+## Flowchart
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read A, B, C/]
+    B --> C[Max = A]
+    C --> D{B > Max?}
+    D -->|Yes| E[Max = B]
+    D -->|No| F{C > Max?}
+    E --> F
+    F -->|Yes| G[Max = C]
+    F -->|No| H[/Print Max/]
+    G --> H
+    H --> I([End])
+```
+
+## Python Code
+```python
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+c = float(input("Enter third number: "))
+
+largest = a
+if b > largest:
+    largest = b
+if c > largest:
+    largest = c
+
+print("Largest:", largest)
+```

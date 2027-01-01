@@ -1,0 +1,27 @@
+# P2: Age in Days
+
+## Algorithm
+1. Start
+2. Read age in years (Y)
+3. Calculate Months = Y * 12
+4. Calculate Days = Y * 365
+5. Print Months and Days
+6. End
+
+## Flowchart
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read Y/]
+    B --> C[Months = Y * 12<br/>Days = Y * 365]
+    C --> D[/Print Months, Days/]
+    D --> E([End])
+```
+
+## Python Code
+```python
+years = int(input("Enter age in years: "))
+months = years * 12
+days = years * 365
+print("Months:", months)
+print("Days:", days)
+```

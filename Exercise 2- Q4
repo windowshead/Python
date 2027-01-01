@@ -1,0 +1,27 @@
+# P4: Last Digit
+
+## Algorithm
+1. Start
+2. Read integer (N)
+3. Calculate LastDigit = abs(N) % 10
+4. Calculate Remaining = int(N / 10) (integer division `//` in Python)
+5. Print LastDigit and Remaining
+6. End
+
+## Flowchart
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read N/]
+    B --> C[LastDigit = abs N % 10<br/>Remaining = N // 10]
+    C --> D[/Print LastDigit, Remaining/]
+    D --> E([End])
+```
+
+## Python Code
+```python
+n = int(input("Enter an integer: "))
+last_digit = abs(n) % 10
+remaining = n // 10
+print("Last digit:", last_digit)
+print("Number without last digit:", remaining)
+```

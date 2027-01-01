@@ -1,0 +1,24 @@
+# Exercise 1 — Question 1: Temperature
+
+## Algorithm
+1. Start
+2. Read Celsius (C)
+3. Calculate F = (9 / 5) * C + 32
+4. Print Fahrenheit (F)
+5. End
+
+## Flowchart
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read C/]
+    B --> C[F = 9/5 * C + 32]
+    C --> D[/Print F/]
+    D --> E([End])
+```
+
+## Python Code
+```python
+c = float(input("Enter temperature in Celsius: "))
+f = (9 / 5) * c + 32
+print("Fahrenheit:", f)
+```

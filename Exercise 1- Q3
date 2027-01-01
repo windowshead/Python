@@ -1,0 +1,28 @@
+# Exercise 1 — Question 3: Pass or Fail
+
+## Algorithm
+1. Start
+2. Read student mark (M)
+3. If M >= 50, print "Pass"
+4. Else, print "Fail"
+5. End
+
+## Flowchart
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read M/]
+    B --> C{M >= 50?}
+    C -->|Yes| D[/Print "Pass"/]
+    C -->|No| E[/Print "Fail"/]
+    D --> F([End])
+    E --> F
+```
+
+## Python Code
+```python
+mark = float(input("Enter mark: "))
+if mark >= 50:
+    print("Pass")
+else:
+    print("Fail")
+```

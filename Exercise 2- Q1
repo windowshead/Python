@@ -1,0 +1,28 @@
+# P1: Rectangle
+
+## Algorithm
+1. Start
+2. Read length (L) and width (W)
+3. Calculate Area = L * W
+4. Calculate Perimeter = 2 * (L + W)
+5. Print Area and Perimeter
+6. End
+
+## Flowchart
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read L, W/]
+    B --> C[Area = L * W<br/>Perimeter = 2 * L + W]
+    C --> D[/Print Area, Perimeter/]
+    D --> E([End])
+```
+
+## Python Code
+```python
+length = float(input("Enter length: "))
+width = float(input("Enter width: "))
+area = length * width
+perimeter = 2 * (length + width)
+print("Area:", area)
+print("Perimeter:", perimeter)
+```

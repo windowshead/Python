@@ -1,0 +1,25 @@
+# P3: Currency
+
+## Algorithm
+1. Start
+2. Read amount in USD and exchange rate (Rate)
+3. Calculate IQD = USD * Rate
+4. Print IQD formatted with commas
+5. End
+
+## Flowchart
+```mermaid
+flowchart TD
+    A([Start]) --> B[/Read USD, Rate/]
+    B --> C[IQD = USD * Rate]
+    C --> D[/Print IQD with commas/]
+    D --> E([End])
+```
+
+## Python Code
+```python
+usd = float(input("Enter amount in USD: "))
+rate = float(input("Enter today's IQD rate: "))
+iqd = usd * rate
+print(f"{iqd:,.0f} IQD")
+```
